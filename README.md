@@ -90,17 +90,12 @@ Task: 1 – App Concept and Screen Flow
 ## 8. Screen Flow Diagram
 
 ```mermaid
+
 flowchart TD
     A[Login Screen] --> B[Home Screen]
     B --> C[Study Timetable]
     B --> D[Task Manager]
     B --> E[Reminders]
     B --> F[Progress]
-
-
-
-## 9. Conclusion
-
-The Study Planner App helps students manage their study schedules, tasks, reminders and academic progress. It makes studying more organized and productive.
 
 
