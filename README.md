@@ -86,3 +86,15 @@ The Study Planner App aims to make student life more organized and productive th
 Project: Study Planner App
 Internship: SWYNEX Technologies
 Task: 1 – App Concept and Screen Flow
+
+## 8. Screen Flow Diagram
+
+```mermaid
+flowchart TD
+    A[Login Screen] --> B[Home Screen]
+    B --> C[Study Timetable]
+    B --> D[Task Manager]
+    B --> E[Reminders]
+    B --> F[Progress]
+
+
