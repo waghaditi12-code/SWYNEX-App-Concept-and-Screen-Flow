@@ -79,10 +79,6 @@ Users can navigate between the main screens using the app navigation menu.
 - Provides reminders for important dates.
 - Helps students monitor their study progress.
 
-7. Conclusion
-
-The Study Planner App aims to make student life more organized and productive through simple study planning and task management features.
-
 Project: Study Planner App
 Internship: SWYNEX Technologies
 Task: 1 – App Concept and Screen Flow
