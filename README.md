@@ -96,7 +96,7 @@ flowchart TD
     B --> D[Task Manager]
     B --> E[Reminders]
     B --> F[Progress]
-
+```
 
 ## 9. Conclusion
 
