@@ -96,6 +96,8 @@ flowchart TD
     B --> D[Task Manager]
     B --> E[Reminders]
     B --> F[Progress]
+## 9. Conclusion
 
+The Study Planner App helps students manage their study schedules, tasks, reminders and academic progress. It makes studying more organized and productive.
 
 
